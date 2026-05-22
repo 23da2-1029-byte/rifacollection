@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "746264025472",
+    "project_id": "rifacollection-81491",
+    "storage_bucket": "rifacollection-81491.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746264025472:android:cf969e3da065c6902e4965",
+        "android_client_info": {
+          "package_name": "com.example.rifacollection"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "746264025472-q61nvb5anf982s92sr1moastj3jnqjoo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqa0QxC8JZ7JiBgpkQqa3YO2i95DPhC2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "746264025472-q61nvb5anf982s92sr1moastj3jnqjoo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
